@@ -23,10 +23,10 @@ website:
   repo-url: https://github.com/mcanouil/quarto-offcanvas
   open-graph:
     image: assets/social/og-image.png
-    image-alt: "The quarto-offcanvas social card: the extension name and the \"filter\" badge over the line \"Create elegant sliding panels for sidebars and menus\", beside a dark code window showing document.qmd."
+    image-alt: "Social card for quarto-offcanvas: the name over the line 'Build Bootstrap offcanvas panels from a div, opened by a generated trigger.', with the type filter under a thin line."
   twitter-card:
     image: assets/social/og-image.png
-    image-alt: "The quarto-offcanvas social card: the extension name and the \"filter\" badge over the line \"Create elegant sliding panels for sidebars and menus\", beside a dark code window showing document.qmd."
+    image-alt: "Social card for quarto-offcanvas: the name over the line 'Build Bootstrap offcanvas panels from a div, opened by a generated trigger.', with the type filter under a thin line."
   # The Quarto project root is docs/, so the repository links need the
   # subdirectory the pages actually live in; without it every "Edit this page"
   # and "Report an issue" link points at the repository root and 404s.
