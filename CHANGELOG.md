@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- fix: Check the attributes of an offcanvas panel through its element, so a wrongly typed attribute is reported once.
+
 ## 1.4.2 (2026-11-17)
 
 - fix: The HTML dependency folder now uses the extension version, so browsers load the new files after an upgrade. (#47)

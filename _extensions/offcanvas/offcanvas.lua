@@ -539,7 +539,7 @@ local function process_offcanvas(el)
     return el
   end
 
-  local resolved = checker:attributes(el.attributes, 'offcanvas')
+  local resolved = checker:element(el)
 
   local offcanvas_id = el.identifier ~= '' and el.identifier or unique_offcanvas_id()
 
