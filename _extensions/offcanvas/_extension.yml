@@ -1,6 +1,6 @@
 title: Offcanvas
 author: Mickaël Canouil
-version: 1.4.2
+version: 1.4.3
 quarto-required: ">=1.11.9"
 contributes:
   filters:

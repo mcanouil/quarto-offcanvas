@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 1.4.3 (2026-12-01)
+
 - build: Resolve the attributes of an offcanvas panel from the element, so the groups for its classes, identifier prefix, element type and `_any` all apply.
 
 ## 1.4.2 (2026-11-17)
