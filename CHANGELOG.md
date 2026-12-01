@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- fix: Check the attributes of an offcanvas panel through its element, so a wrongly typed attribute is reported once.
+- build: Resolve the attributes of an offcanvas panel from the element, so the groups for its classes, identifier prefix, element type and `_any` all apply.
 
 ## 1.4.2 (2026-11-17)
 
