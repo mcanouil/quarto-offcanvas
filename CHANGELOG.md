@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- build: Resolve the attributes of an offcanvas panel from the element, so the groups for its classes, identifier prefix, element type and `_any` all apply.
+
 ## 1.4.2 (2026-11-17)
 
 - fix: The HTML dependency folder now uses the extension version, so browsers load the new files after an upgrade. (#47)
