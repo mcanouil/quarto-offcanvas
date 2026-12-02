@@ -1,0 +1,21 @@
+---
+title: "Disabled fixture"
+format: html
+filters:
+  - offcanvas
+extensions:
+  offcanvas:
+    enabled: false
+    overtake-margins: true
+---
+
+:::: {.offcanvas trigger-text="Open the panel"}
+
+# Panel heading
+
+Panel body text.
+::::
+
+::: {.column-margin}
+Margin note text.
+:::
