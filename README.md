@@ -15,6 +15,17 @@ This will install the extension under the `_extensions` subdirectory.
 
 If you're using version control, you will want to check in this directory.
 
+## Turning the extension off
+
+Set `enabled: false` under `extensions.offcanvas` in the front matter of a page.
+The extension then leaves that page as it is: no panel, no trigger and no stylesheet.
+
+```yaml
+extensions:
+  offcanvas:
+    enabled: false
+```
+
 ## Documentation
 
 The full documentation lives at <https://m.canouil.dev/quarto-offcanvas/>: every panel and trigger attribute, document-wide defaults, margin overtaking, Bootstrap's version requirements, and panels you can open.

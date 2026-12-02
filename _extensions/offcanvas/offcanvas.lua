@@ -48,7 +48,8 @@ local check = require(quarto.utils.resolve_path('_vendor/quarto-lua-modules/sche
 ---
 --- The extension contributes a filter and no shortcode, so the check runs from
 --- the `Meta` pass, before the first option is read. There is nowhere else it
---- could run.
+--- could run. `check.guard` wraps the filter at the end of this file, so a page
+--- with `enabled: false` runs none of it.
 ---
 --- A schema that cannot be read is reported by the module as an error and the
 --- render carries on: a configuration file must not stop a document.
@@ -127,6 +128,11 @@ local function get_offcanvas_meta(meta)
   -- the whole block it feeds is gated the same way.
   if quarto.doc.is_format('html:js') and quarto.doc.has_bootstrap() then
     checker:options(meta)
+
+    html_mod.ensure_html_dependency({
+      name = 'quarto-offcanvas',
+      stylesheets = { 'offcanvas.css' }
+    })
 
     for key, _ in pairs(offcanvas_settings_defaults) do
       offcanvas_settings[key] = get_offcanvas_option(key)
@@ -758,16 +764,8 @@ end
 -- FILTER EXPORT
 -- ============================================================================
 
---- Initialise offcanvas CSS dependency
-if quarto.doc.is_format('html:js') and quarto.doc.has_bootstrap() then
-  html_mod.ensure_html_dependency({
-    name = 'quarto-offcanvas',
-    stylesheets = { 'offcanvas.css' }
-  })
-end
-
-return {
+return check.guard(checker, {
   { Meta = get_offcanvas_meta },
   { Div = process_div },
   { Span = convert_margin_to_offcanvas }
-}
+})
