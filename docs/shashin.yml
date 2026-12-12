@@ -1,0 +1,59 @@
+version: 1
+root: ..
+build: _samples
+output: assets/gallery
+base-path: "/quarto-offcanvas"
+inputs:
+  - _samples
+  - ../_extensions/offcanvas
+  - _scripts/capture.sh
+  - _scripts/render-samples.sh
+shots:
+  - name: edges-clip
+    source: _output/edges.html
+    kind: video
+    viewport: {width: 960, height: 540}
+    aria-label: "A reader opens panels from the end, the start and the top edge of a page, and closes each one."
+    description: "The page shows the title Release notes and four buttons: From the start, From the end, From the top and From the bottom. The reader selects From the end, and a panel slides in from the right edge with a close button in its header and a Close button in its footer. The reader selects the Close button, and the panel slides out. The reader then selects From the start, and a panel slides in from the left edge. The reader presses Esc, and it closes. The reader finally selects From the top, and a panel slides down from the top edge. The reader selects the close button in its header, and it closes."
+    steps:
+      - wait: 800
+      - click: '[data-bs-target="#oc-2"]'
+      - wait: 1500
+      - click: "#oc-2 .offcanvas-footer .btn"
+      - wait: 1000
+      - click: '[data-bs-target="#oc-1"]'
+      - wait: 1500
+      - press: Escape
+      - wait: 1000
+      - click: '[data-bs-target="#oc-3"]'
+      - wait: 1500
+      - click: "#oc-3 .btn-close"
+      - wait: 1000
+  - name: edges-poster
+    source: _output/edges.html
+    kind: html
+    viewport: {width: 960, height: 540}
+  - name: edges-start
+    source: _output/edges.html
+    kind: html
+    viewport: {width: 1280, height: 800}
+    steps:
+      - click: '[data-bs-target="#oc-1"]'
+  - name: edges-end
+    source: _output/edges.html
+    kind: html
+    viewport: {width: 1280, height: 800}
+    steps:
+      - click: '[data-bs-target="#oc-2"]'
+  - name: edges-top
+    source: _output/edges.html
+    kind: html
+    viewport: {width: 1280, height: 800}
+    steps:
+      - click: '[data-bs-target="#oc-3"]'
+  - name: edges-bottom
+    source: _output/edges.html
+    kind: html
+    viewport: {width: 1280, height: 800}
+    steps:
+      - click: '[data-bs-target="#oc-4"]'

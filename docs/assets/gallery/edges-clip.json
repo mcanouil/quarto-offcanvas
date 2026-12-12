@@ -1,0 +1,5 @@
+{
+  "aria-label": "A reader opens panels from the end, the start and the top edge of a page, and closes each one.",
+  "description": "The page shows the title Release notes and four buttons: From the start, From the end, From the top and From the bottom. The reader selects From the end, and a panel slides in from the right edge with a close button in its header and a Close button in its footer. The reader selects the Close button, and the panel slides out. The reader then selects From the start, and a panel slides in from the left edge. The reader presses Esc, and it closes. The reader finally selects From the top, and a panel slides down from the top edge. The reader selects the close button in its header, and it closes.",
+  "duration": 8.88
+}
