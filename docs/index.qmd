@@ -80,13 +80,13 @@ Each edge has its own `placement`, and the top and bottom panels are sized by `h
 
 ::: {layout-ncol=2}
 
-![From the start](assets/gallery/edges-start.png){group="edges" fig-alt="A release notes page dimmed by a backdrop, with a panel open on the left edge titled Start panel and a list of three steps." width="1280" height="800" loading="lazy"}
+![From the start](assets/gallery/edges-start.png){group="edges" fig-alt="A release notes page dimmed by a backdrop, with a panel open on the left edge titled Start panel and a list of three steps: Install the extension, Add the filter and Write the div." width="800" height="500" loading="lazy"}
 
-![From the end](assets/gallery/edges-end.png){group="edges" fig-alt="A release notes page dimmed by a backdrop, with a panel open on the right edge titled End panel and a Close button in its footer." width="1280" height="800" loading="lazy"}
+![From the end](assets/gallery/edges-end.png){group="edges" fig-alt="A release notes page dimmed by a backdrop, with a panel open on the right edge titled End panel and a Close button in its footer." width="800" height="500" loading="lazy"}
 
-![From the top](assets/gallery/edges-top.png){group="edges" fig-alt="A release notes page dimmed by a backdrop, with a short panel open along the top edge titled Top panel." width="1280" height="800" loading="lazy"}
+![From the top](assets/gallery/edges-top.png){group="edges" fig-alt="A short panel titled Top panel open across the full width of the top edge, covering the page heading and its buttons, above a grey backdrop." width="800" height="500" loading="lazy"}
 
-![From the bottom](assets/gallery/edges-bottom.png){group="edges" fig-alt="A release notes page dimmed by a backdrop, with a short panel open along the bottom edge titled Bottom panel." width="1280" height="800" loading="lazy"}
+![From the bottom](assets/gallery/edges-bottom.png){group="edges" fig-alt="A release notes page dimmed by a backdrop, with a short panel open along the bottom edge titled Bottom panel." width="800" height="500" loading="lazy"}
 
 :::
 

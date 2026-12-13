@@ -36,24 +36,24 @@ shots:
   - name: edges-start
     source: _output/edges.html
     kind: html
-    viewport: {width: 1280, height: 800}
+    viewport: {width: 800, height: 500}
     steps:
       - click: '[data-bs-target="#oc-1"]'
   - name: edges-end
     source: _output/edges.html
     kind: html
-    viewport: {width: 1280, height: 800}
+    viewport: {width: 800, height: 500}
     steps:
       - click: '[data-bs-target="#oc-2"]'
   - name: edges-top
     source: _output/edges.html
     kind: html
-    viewport: {width: 1280, height: 800}
+    viewport: {width: 800, height: 500}
     steps:
       - click: '[data-bs-target="#oc-3"]'
   - name: edges-bottom
     source: _output/edges.html
     kind: html
-    viewport: {width: 1280, height: 800}
+    viewport: {width: 800, height: 500}
     steps:
       - click: '[data-bs-target="#oc-4"]'
