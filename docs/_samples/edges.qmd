@@ -1,0 +1,61 @@
+---
+title: "Release notes"
+format:
+  html:
+    theme: cosmo
+    toc: false
+filters:
+  - offcanvas
+extensions:
+  offcanvas:
+    width: 360px
+    height: 240px
+    trigger-class: btn btn-outline-primary
+---
+
+Open a panel from any edge of the window.
+Each panel holds ordinary Markdown, and its trigger is a button.
+
+::: {style="display: flex; flex-wrap: wrap; gap: 0.5rem;"}
+
+:::: {.offcanvas placement="start" trigger-text="From the start"}
+
+## Start panel
+
+A panel on the start edge, with a list.
+
+- Install the extension.
+- Add the filter.
+- Write the div.
+
+::::
+
+:::: {.offcanvas placement="end" trigger-text="From the end"}
+
+## End panel
+
+A panel on the end edge, with a footer.
+
+---
+
+[Close](#){.btn .btn-secondary bs-dismiss="offcanvas"}
+
+::::
+
+:::: {.offcanvas placement="top" trigger-text="From the top"}
+
+## Top panel
+
+A panel on the top edge, sized by its height.
+
+::::
+
+:::: {.offcanvas placement="bottom" trigger-text="From the bottom"}
+
+## Bottom panel
+
+A panel on the bottom edge, sized by its height.
+
+::::
+
+:::
