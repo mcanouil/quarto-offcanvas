@@ -74,7 +74,7 @@ The content stays markdown.
 A page with four triggers, one for each edge of the window.
 The clip opens a panel from the end, the start and the top, and closes each one.
 
-{{< clip assets/gallery/edges-clip.mp4 poster=assets/gallery/edges-poster.png autoplay loop >}}
+{{< clip assets/gallery/edges-clip.mp4 autoplay loop poster=assets/gallery/edges-poster.png >}}
 
 Each edge has its own `placement`, and the top and bottom panels are sized by `height`.
 
